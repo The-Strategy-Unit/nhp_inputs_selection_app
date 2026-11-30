@@ -49,12 +49,26 @@ ui_body <- function() {
     bslib::card(
       fill = FALSE,
       bslib::card_header(
-        "Please Note",
+        "Documentation",
         class = "bg-primary"
       ),
       shiny::HTML(
         markdown::mark_html(
-          app_sys("please-note.md"),
+          app_sys("documentation.md"),
+          output = FALSE,
+          template = FALSE
+        )
+      )
+    ),
+    bslib::card(
+      fill = FALSE,
+      bslib::card_header(
+        "Acknowledgement",
+        class = "bg-primary"
+      ),
+      shiny::HTML(
+        markdown::mark_html(
+          app_sys("acknowledgement.md"),
           output = FALSE,
           template = FALSE
         )
