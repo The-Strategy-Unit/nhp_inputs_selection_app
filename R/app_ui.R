@@ -149,7 +149,7 @@ ui_body <- function() {
               "mailto:mlcsu.su.datascience@nhs.net?subject=OpenPlan request: ",
               "detailed baseline data&body=I am requesting the detailed ",
               "baseline data for [scheme name] for financial year [YYYY/YY], as ",
-              "instructed in the OpenPlan Hospital Demand Model inputs app."
+              "instructed in the OpenPlan hospital demand model inputs app."
             )
           ),
           "and review it before you run the model."

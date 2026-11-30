@@ -1,4 +1,4 @@
-To begin developing a scenario for the OpenPlan Hospital Demand Model, you must:
+To begin developing a scenario for the OpenPlan hospital demand model, you must:
 
 1. Be granted a Posit Connect account and be added to the appropriate provider group.
 You cannot run the model otherwise. After completing the relevant training, contact [the Strategy Unit Data Science team](mailto:mlcsu.su.datascience@nhs.net) or (preferably) your Model Relationship Manager (if you have one) to set this up.
@@ -10,6 +10,6 @@ You must [provide a sensible name](https://connect.strategyunitwm.nhs.uk/nhp/pro
 
 Pay attention to any messages shown in the selection boxes, which give further information or warnings.
 
-Note that the interactive map will update when you choose a provider and its peers will be shown.
+Note that the interactive map on this page will update to show the chosen provider and its peers.
 Click points on the map to reveal the name of the provider.
 See the collapsed 'peers' box underneath the map for the full list of peers.
